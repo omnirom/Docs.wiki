@@ -5,7 +5,5 @@
 ## Device development
 - [Porting Omni](https://github.com/omnirom/Docs/blob/master/Porting_Omni_To_Your_Device.md)
 ## Software development
-#### Understanding Omni specific code architecture 
-- OmniGears
-- OmniLib
-- OmniBrain
+- Extending Android Settings
+- OmniEvents development
