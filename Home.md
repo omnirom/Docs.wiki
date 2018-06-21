@@ -9,4 +9,4 @@
 - [Porting Omni](https://github.com/omnirom/Docs/blob/master/Porting_Omni_To_Your_Device.md)
 ## Software development
 - [Extending Android Settings](https://github.com/omnirom/Docs/wiki/Extending-Android-Settings)
-- OmniEvents development
+- [OmniEvents development](https://github.com/omnirom/Docs/wiki/OmniEvents-development)
