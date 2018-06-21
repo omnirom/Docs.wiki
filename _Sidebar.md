@@ -12,4 +12,4 @@
 
 **Software development**
 * [Extending Android Settings](https://github.com/omnirom/Docs/wiki/Extending-Android-Settings)
-* OmniEvents development
+* [OmniEvents development](https://github.com/omnirom/Docs/wiki/OmniEvents-development)
