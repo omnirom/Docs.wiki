@@ -1,5 +1,5 @@
 **Basic rules**
-* [Code of Conduct](https://github.com/omnirom/omni_community/blob/master/Code_of_Conduct.md)
+* [Code of Conduct](https://github.com/omnirom/Docs/wiki/Code-of-Conduct)
 * [Gerrit rules](https://github.com/omnirom/Docs/blob/master/Gerrit_rules.md)
 * [License you code](https://github.com/omnirom/Docs/blob/master/License_template.md)
 
